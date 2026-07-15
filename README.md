@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MACL010621MSLRNYA7
+MACL010621MSLRNYA7
